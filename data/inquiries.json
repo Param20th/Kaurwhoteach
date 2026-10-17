@@ -1,0 +1,19 @@
+[
+  {
+    "id": "inq_mvb57z75_p8kd",
+    "studentName": "Aarav Sharma",
+    "parentName": "Priya Sharma",
+    "parentEmail": "priya.sharma@example.com",
+    "parentWhatsApp": "+15551234567",
+    "studentClass": "Class 10",
+    "curriculum": "CBSE",
+    "preferredSchedule": "Weekday Evenings",
+    "preferredTimeSlot": "5:00 PM - 6:30 PM",
+    "timeZone": "America/Toronto",
+    "learningRequirements": "Trigonometry proofs and quadratic equations",
+    "additionalMessage": null,
+    "consentGiven": true,
+    "createdAt": "2026-10-16T15:49:20.753Z",
+    "status": "received"
+  }
+]

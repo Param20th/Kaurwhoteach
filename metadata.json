@@ -1,0 +1,6 @@
+{
+  "name": "Kaurwhoteach — Premium Mathematics Tuition",
+  "description": "Personalized live online mathematics tuition for Classes 6–12 by Kaurwhoteach. Conceptual understanding, Canadian-level expertise, and flexible schedules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
